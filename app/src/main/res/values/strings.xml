@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Lista de Compras</string>
+    <string name="shopping_list">Lista de Compras</string>
+    <string name="add_product">Agregar producto</string>
+    <string name="product_name">Nombre del producto</string>
+    <string name="add_element">Agregar elemento</string>
+    <string name="cancel">Cancelar</string>
+    <string name="create">Crear</string>
+    <string name="no_products">No hay productos que mostrar</string>
+    <string name="press_to_add">Presiona + para agregar</string>
+    <string name="shopping_cart">Carrito de compras</string>
+    <string name="delete">Eliminar</string>
+    <string name="purchased">Comprado</string>
+    <string name="not_purchased">No comprado</string>
+</resources>
